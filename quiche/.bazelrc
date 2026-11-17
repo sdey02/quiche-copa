@@ -14,3 +14,7 @@ build --copt=-Wno-narrowing
 
 # There is no system ICU on non-Linux platforms
 build:macos --@com_google_googleurl//build_config:system_icu=0
+
+# Local: Xcode 27's clang reads SDKSettings.json at the SDK root, which the default
+# rules_cc toolchain rejects as a non-builtin include. apple_support's toolchain allows it.
+build:macos --extra_toolchains=@@apple_support++apple_cc_configure_extension+local_config_apple_cc_toolchains//:all
