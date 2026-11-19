@@ -8,6 +8,7 @@
 #include "quiche/quic/core/congestion_control/bbr2_sender.h"
 #include "quiche/quic/core/congestion_control/bbr3_sender.h"
 #include "quiche/quic/core/congestion_control/bbr_sender.h"
+#include "quiche/quic/core/congestion_control/copa_sender.h"
 #include "quiche/quic/core/congestion_control/prague_sender.h"
 #include "quiche/quic/core/congestion_control/tcp_cubic_sender_bytes.h"
 #include "quiche/quic/core/crypto/quic_random.h"
@@ -66,6 +67,9 @@ SendAlgorithmInterface* SendAlgorithmInterface::Create(
     case kPragueCubic:
       return new PragueSender(clock, rtt_stats, initial_congestion_window,
                               max_congestion_window, stats);
+    case kCopa:
+      return new CopaSender(rtt_stats, initial_congestion_window,
+                            max_congestion_window);
   }
   return nullptr;
 }

@@ -481,6 +481,7 @@ enum CongestionControlType {
   kBBRv2,  // This has some changes from BBRv3 as well.
   kBBRv3,
   kPragueCubic,
+  kCopa,
 };
 
 QUICHE_EXPORT std::string CongestionControlTypeToString(

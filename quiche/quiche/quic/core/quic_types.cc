@@ -342,6 +342,8 @@ std::string CongestionControlTypeToString(CongestionControlType cc_type) {
       return "GoogCC";
     case kPragueCubic:
       return "PRAGUE_CUBIC";
+    case kCopa:
+      return "COPA";
   }
   return absl::StrCat("Unknown(", static_cast<int>(cc_type), ")");
 }
