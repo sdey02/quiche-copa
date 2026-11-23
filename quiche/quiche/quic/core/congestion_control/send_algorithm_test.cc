@@ -132,7 +132,7 @@ std::string TestParamToString(
 std::vector<TestParams> GetTestParams() {
   std::vector<TestParams> params;
   for (const CongestionControlType congestion_control_type :
-       {kBBR, kBBRv2, kCubicBytes, kRenoBytes}) {
+       {kBBR, kBBRv2, kCubicBytes, kRenoBytes, kCopa}) {
     params.push_back(TestParams(congestion_control_type));
   }
   return params;
