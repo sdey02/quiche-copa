@@ -1264,6 +1264,7 @@ quiche_tests_srcs = [
     "quic/core/congestion_control/bandwidth_sampler_test.cc",
     "quic/core/congestion_control/bbr_sender_test.cc",
     "quic/core/congestion_control/bbrx_simulator_test.cc",
+    "quic/core/congestion_control/copa_experiment_test.cc",
     "quic/core/congestion_control/copa_sender_test.cc",
     "quic/core/congestion_control/cubic_bytes_test.cc",
     "quic/core/congestion_control/general_loss_algorithm_test.cc",

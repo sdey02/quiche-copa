@@ -1266,6 +1266,7 @@
     "quiche/quic/core/congestion_control/bandwidth_sampler_test.cc",
     "quiche/quic/core/congestion_control/bbr_sender_test.cc",
     "quiche/quic/core/congestion_control/bbrx_simulator_test.cc",
+    "quiche/quic/core/congestion_control/copa_experiment_test.cc",
     "quiche/quic/core/congestion_control/copa_sender_test.cc",
     "quiche/quic/core/congestion_control/cubic_bytes_test.cc",
     "quiche/quic/core/congestion_control/general_loss_algorithm_test.cc",
