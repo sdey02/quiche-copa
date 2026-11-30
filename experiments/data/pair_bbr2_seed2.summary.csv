@@ -1,0 +1,3 @@
+flow,cc,start_s,bytes_received,packets_sent,packets_lost,bytes_sent,bytes_retransmitted
+0,bbr2,0,43762790,36349,342,45436250,427500
+1,bbr2,10,29072149,24238,303,30297500,378785

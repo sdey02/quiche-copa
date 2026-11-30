@@ -1,0 +1,3 @@
+flow,cc,start_s,bytes_received,packets_sent,packets_lost,bytes_sent,bytes_retransmitted
+0,copadefault,0,16011921,13149,0,16436250,0
+1,bbr3,10,56621720,46602,0,58252500,0

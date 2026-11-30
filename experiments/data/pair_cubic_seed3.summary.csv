@@ -1,0 +1,3 @@
+flow,cc,start_s,bytes_received,packets_sent,packets_lost,bytes_sent,bytes_retransmitted
+0,cubic,0,47657862,39445,221,49306250,276250
+1,cubic,10,25244478,20868,68,26085000,85175

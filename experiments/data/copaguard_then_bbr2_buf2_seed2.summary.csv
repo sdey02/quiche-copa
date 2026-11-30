@@ -1,0 +1,3 @@
+flow,cc,start_s,bytes_received,packets_sent,packets_lost,bytes_sent,bytes_retransmitted
+0,copaguard,0,31399692,25940,120,32424995,150984
+1,bbr2,10,41283683,34169,203,42711249,253749

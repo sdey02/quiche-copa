@@ -1,0 +1,561 @@
+Running main() from gmock_main.cc
+[==========] Running 276 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 276 tests from CopaExperiments/CopaExperimentTest
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copa_buf1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copa_buf1_seed1 (230 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copa_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copa_deep_seed1 (228 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copa_shallow_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copa_shallow_seed1 (674 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_copa_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_copa_seed1 (273 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_1_seed1 (278 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_10_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_10_seed1 (641 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_50_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_50_seed1 (581 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_copa_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_copa_seed1 (174 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_buf1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_buf1_seed1 (226 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_deep_seed1 (224 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_shallow_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_shallow_seed1 (616 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_copadefault_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_copadefault_seed1 (231 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_1_seed1 (274 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_10_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_10_seed1 (584 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_50_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_50_seed1 (579 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_copadefault_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_copadefault_seed1 (166 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_buf1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_buf1_seed1 (226 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_deep_seed1 (224 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_shallow_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_shallow_seed1 (453 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_copaguard_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_copaguard_seed1 (273 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_1_seed1 (282 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_10_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_10_seed1 (580 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_50_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_50_seed1 (496 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_copaguard_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_copaguard_seed1 (175 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr_buf1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr_buf1_seed1 (233 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr_deep_seed1 (226 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr_shallow_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr_shallow_seed1 (633 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_bbr_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_bbr_seed1 (406 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_1_seed1 (324 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_10_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_10_seed1 (647 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_50_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_50_seed1 (575 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_bbr_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_bbr_seed1 (331 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_buf1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_buf1_seed1 (315 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_deep_seed1 (228 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_shallow_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_shallow_seed1 (490 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_bbr2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_bbr2_seed1 (560 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_1_seed1 (348 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_10_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_10_seed1 (576 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_50_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_50_seed1 (422 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_bbr2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_bbr2_seed1 (336 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_buf1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_buf1_seed1 (337 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_deep_seed1 (228 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_shallow_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_shallow_seed1 (514 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_bbr3_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_bbr3_seed1 (365 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_1_seed1 (387 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_10_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_10_seed1 (577 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_50_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_50_seed1 (405 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_bbr3_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_bbr3_seed1 (335 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_cubic_buf1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_cubic_buf1_seed1 (600 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_cubic_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_cubic_deep_seed1 (355 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_cubic_shallow_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_cubic_shallow_seed1 (454 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_cubic_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_cubic_seed1 (415 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_1_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_1_seed1 (585 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_10_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_10_seed1 (277 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_50_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_50_seed1 (125 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_cubic_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_cubic_seed1 (447 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_buf2_seed1 (307 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_deep_seed1 (261 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copa_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copa_buf2_seed1 (345 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_buf2_seed1 (312 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_deep_seed1 (264 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copa_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copa_buf2_seed1 (353 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_buf2_seed1 (319 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_deep_seed1 (315 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copa_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copa_buf2_seed1 (320 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_buf2_seed1 (310 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_deep_seed1 (293 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copa_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copa_buf2_seed1 (511 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_buf2_seed1 (238 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_deep_seed1 (262 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copadefault_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copadefault_buf2_seed1 (257 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_buf2_seed1 (241 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_deep_seed1 (239 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copadefault_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copadefault_buf2_seed1 (241 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_buf2_seed1 (237 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_deep_seed1 (240 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copadefault_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copadefault_buf2_seed1 (241 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_buf2_seed1 (270 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_deep_seed1 (330 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copadefault_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copadefault_buf2_seed1 (458 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_buf2_seed1 (311 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_deep_seed1 (277 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copaguard_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copaguard_buf2_seed1 (284 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_buf2_seed1 (303 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_deep_seed1 (268 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copaguard_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copaguard_buf2_seed1 (298 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_buf2_seed1 (306 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_deep_seed1 (340 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copaguard_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copaguard_buf2_seed1 (291 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_buf2_seed1 (293 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_deep_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_deep_seed1 (295 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copaguard_buf2_seed1
+[       OK ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copaguard_buf2_seed1 (474 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copa_buf1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copa_buf1_seed2 (227 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copa_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copa_deep_seed2 (227 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copa_shallow_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copa_shallow_seed2 (661 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_copa_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_copa_seed2 (268 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_1_seed2 (311 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_10_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_10_seed2 (573 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_50_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_50_seed2 (640 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_copa_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_copa_seed2 (180 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_buf1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_buf1_seed2 (227 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_deep_seed2 (224 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_shallow_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_shallow_seed2 (628 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_copadefault_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_copadefault_seed2 (237 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_1_seed2 (288 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_10_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_10_seed2 (573 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_50_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_50_seed2 (592 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_copadefault_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_copadefault_seed2 (167 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_buf1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_buf1_seed2 (230 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_deep_seed2 (229 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_shallow_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_shallow_seed2 (513 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_copaguard_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_copaguard_seed2 (276 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_1_seed2 (298 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_10_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_10_seed2 (590 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_50_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_50_seed2 (551 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_copaguard_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_copaguard_seed2 (178 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr_buf1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr_buf1_seed2 (234 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr_deep_seed2 (228 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr_shallow_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr_shallow_seed2 (579 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_bbr_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_bbr_seed2 (426 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_1_seed2 (286 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_10_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_10_seed2 (582 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_50_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_50_seed2 (571 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_bbr_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_bbr_seed2 (310 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_buf1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_buf1_seed2 (311 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_deep_seed2 (221 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_shallow_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_shallow_seed2 (480 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_bbr2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_bbr2_seed2 (494 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_1_seed2 (367 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_10_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_10_seed2 (585 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_50_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_50_seed2 (440 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_bbr2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_bbr2_seed2 (355 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_buf1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_buf1_seed2 (341 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_deep_seed2 (230 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_shallow_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_shallow_seed2 (508 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_bbr3_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_bbr3_seed2 (364 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_1_seed2 (393 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_10_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_10_seed2 (612 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_50_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_50_seed2 (393 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_bbr3_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_bbr3_seed2 (343 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_cubic_buf1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_cubic_buf1_seed2 (604 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_cubic_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_cubic_deep_seed2 (354 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_cubic_shallow_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_cubic_shallow_seed2 (458 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_cubic_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_cubic_seed2 (433 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_1_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_1_seed2 (600 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_10_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_10_seed2 (262 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_50_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_50_seed2 (125 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_cubic_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_cubic_seed2 (446 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_buf2_seed2 (323 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_deep_seed2 (281 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copa_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copa_buf2_seed2 (349 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_buf2_seed2 (298 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_deep_seed2 (274 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copa_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copa_buf2_seed2 (332 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_buf2_seed2 (341 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_deep_seed2 (295 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copa_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copa_buf2_seed2 (398 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_buf2_seed2 (312 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_deep_seed2 (292 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copa_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copa_buf2_seed2 (493 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_buf2_seed2 (241 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_deep_seed2 (232 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copadefault_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copadefault_buf2_seed2 (276 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_buf2_seed2 (272 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_deep_seed2 (239 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copadefault_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copadefault_buf2_seed2 (246 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_buf2_seed2 (237 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_deep_seed2 (239 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copadefault_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copadefault_buf2_seed2 (253 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_buf2_seed2 (271 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_deep_seed2 (336 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copadefault_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copadefault_buf2_seed2 (466 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_buf2_seed2 (331 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_deep_seed2 (332 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copaguard_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copaguard_buf2_seed2 (344 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_buf2_seed2 (307 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_deep_seed2 (281 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copaguard_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copaguard_buf2_seed2 (330 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_buf2_seed2 (329 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_deep_seed2 (299 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copaguard_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copaguard_buf2_seed2 (386 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_buf2_seed2 (323 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_deep_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_deep_seed2 (280 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copaguard_buf2_seed2
+[       OK ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copaguard_buf2_seed2 (453 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copa_buf1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copa_buf1_seed3 (229 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copa_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copa_deep_seed3 (227 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copa_shallow_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copa_shallow_seed3 (669 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_copa_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_copa_seed3 (273 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_1_seed3 (273 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_10_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_10_seed3 (626 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_50_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copa_50_seed3 (596 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_copa_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_copa_seed3 (177 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_buf1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_buf1_seed3 (229 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_deep_seed3 (234 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_shallow_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copadefault_shallow_seed3 (628 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_copadefault_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_copadefault_seed3 (239 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_1_seed3 (266 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_10_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_10_seed3 (640 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_50_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copadefault_50_seed3 (638 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_copadefault_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_copadefault_seed3 (168 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_buf1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_buf1_seed3 (229 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_deep_seed3 (229 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_shallow_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_copaguard_shallow_seed3 (461 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_copaguard_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_copaguard_seed3 (275 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_1_seed3 (265 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_10_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_10_seed3 (634 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_50_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_copaguard_50_seed3 (493 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_copaguard_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_copaguard_seed3 (176 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr_buf1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr_buf1_seed3 (231 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr_deep_seed3 (227 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr_shallow_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr_shallow_seed3 (579 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_bbr_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_bbr_seed3 (435 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_1_seed3 (272 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_10_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_10_seed3 (603 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_50_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr_50_seed3 (588 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_bbr_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_bbr_seed3 (292 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_buf1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_buf1_seed3 (314 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_deep_seed3 (226 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_shallow_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr2_shallow_seed3 (488 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_bbr2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_bbr2_seed3 (377 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_1_seed3 (348 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_10_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_10_seed3 (589 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_50_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr2_50_seed3 (416 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_bbr2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_bbr2_seed3 (339 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_buf1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_buf1_seed3 (336 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_deep_seed3 (229 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_shallow_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_bbr3_shallow_seed3 (510 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_bbr3_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_bbr3_seed3 (356 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_1_seed3 (379 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_10_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_10_seed3 (588 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_50_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_bbr3_50_seed3 (469 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_bbr3_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_bbr3_seed3 (347 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_cubic_buf1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_cubic_buf1_seed3 (605 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_cubic_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_cubic_deep_seed3 (359 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/single_cubic_shallow_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/single_cubic_shallow_seed3 (462 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/pair_cubic_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/pair_cubic_seed3 (430 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_1_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_1_seed3 (611 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_10_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_10_seed3 (258 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_50_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/lossy_cubic_50_seed3 (124 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/varying_cubic_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/varying_cubic_seed3 (443 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_buf2_seed3 (335 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr_deep_seed3 (267 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copa_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copa_buf2_seed3 (276 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_buf2_seed3 (298 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr2_deep_seed3 (313 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copa_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copa_buf2_seed3 (386 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_buf2_seed3 (349 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_bbr3_deep_seed3 (300 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copa_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copa_buf2_seed3 (382 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_buf2_seed3 (310 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copa_then_cubic_deep_seed3 (300 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copa_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copa_buf2_seed3 (558 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_buf2_seed3 (241 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr_deep_seed3 (232 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copadefault_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copadefault_buf2_seed3 (240 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_buf2_seed3 (233 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr2_deep_seed3 (233 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copadefault_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copadefault_buf2_seed3 (237 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_buf2_seed3 (239 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_bbr3_deep_seed3 (239 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copadefault_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copadefault_buf2_seed3 (240 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_buf2_seed3 (266 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copadefault_then_cubic_deep_seed3 (333 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copadefault_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copadefault_buf2_seed3 (457 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_buf2_seed3 (356 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr_deep_seed3 (260 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copaguard_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr_then_copaguard_buf2_seed3 (279 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_buf2_seed3 (308 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr2_deep_seed3 (331 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copaguard_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr2_then_copaguard_buf2_seed3 (398 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_buf2_seed3 (320 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_bbr3_deep_seed3 (300 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copaguard_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/bbr3_then_copaguard_buf2_seed3 (404 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_buf2_seed3 (287 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_deep_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/copaguard_then_cubic_deep_seed3 (284 ms)
+[ RUN      ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copaguard_buf2_seed3
+[       OK ] CopaExperiments/CopaExperimentTest.Run/cubic_then_copaguard_buf2_seed3 (466 ms)
+[----------] 276 tests from CopaExperiments/CopaExperimentTest (98868 ms total)
+
+[----------] Global test environment tear-down
+[==========] 276 tests from 1 test suite ran. (98868 ms total)
+[  PASSED  ] 276 tests.
