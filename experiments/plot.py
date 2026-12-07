@@ -16,7 +16,7 @@ from matplotlib.lines import Line2D
 from summarize import HERE, summarize
 
 DATA = os.path.join(HERE, "data")
-# One run of the sender before the velocity reset was added; see REPORT.md.
+# One run of the sender before the velocity reset was added; see ../README.md.
 PAPER_RULE = os.path.join(HERE, "paper_rule")
 FIGURES = os.path.join(HERE, "figures")
 
